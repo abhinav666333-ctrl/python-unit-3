@@ -1,0 +1,5 @@
+# Python 3 project
+# No third-party dependencies are required.
+__pycache__/
+*.py[cod]
+*.tmp
